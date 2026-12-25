@@ -1,0 +1,99 @@
+# --- build output -----------------------------------------------------------
+# `make` creates bin/ itself (mkdir -p), so the whole directory stays out.
+bin/
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.d
+*.gch
+*.pch
+a.out
+core
+core.[0-9]*
+vgcore.*
+*.dSYM/
+perf.data
+perf.data.old
+gmon.out
+*.gcda
+*.gcno
+*.gcov
+callgrind.out.*
+massif.out.*
+
+# --- models and large data: never in the repository ---------------------------
+*.gguf
+*.gguf_file
+*.safetensors
+*.bin.part
+*.imatrix
+
+# --- run artefacts ----------------------------------------------------------
+# reference dumps (SDD1 tensors, tools/sd-dump.patch) and generated pictures
+*.bin
+/ref*/
+qi*.png
+*.lat
+*.log
+*.tsv
+*.nll
+*.logits
+/scratch/
+/out/
+
+# --- python -----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- emacs ------------------------------------------------------------------
+*~
+\#*\#
+.\#*
+*.elc
+auto-save-list/
+tramp
+.org-id-locations
+*_archive
+*_flymake.*
+flycheck_*.el
+/.emacs.desktop
+/.emacs.desktop.lock
+.dir-locals-2.el
+/server/
+.projectile
+.cask/
+dist/
+/elpa/
+/eln-cache/
+TAGS
+GTAGS
+GRTAGS
+GPATH
+.ccls-cache/
+.cache/
+compile_commands.json
+.clangd/
+
+# --- vim, vscode, other editors -------------------------------------------------
+*.swp
+*.swo
+*.swn
+.vscode/
+.idea/
+*.sublime-workspace
+
+# --- OS ---------------------------------------------------------------------
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+.directory
+.Trash-*/
+.nfs*

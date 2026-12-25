@@ -1,0 +1,4 @@
+-Iinclude
+-Isrc
+-march=native
+-std=gnu17
